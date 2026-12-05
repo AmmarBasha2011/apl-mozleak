@@ -1,0 +1,20 @@
+{
+  "name": "mozleak",
+  "package": "mozleak",
+  "version": "1.0.0",
+  "title": "مكتبة mozleak — مكتبة mozleak للغة APL للغة APL",
+  "description": "مكتبة mozleak للغة APL. كلمات عربية للغة APL تلف حزمة mozleak.",
+  "entry": "mozleak_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mozleak"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mozleak"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mozleak"
+}
